@@ -1,0 +1,22 @@
+# Build artifacts
+target/
+build/
+out/
+*.jar
+!dist/*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven local
+.mvn/wrapper/maven-wrapper.jar
+mise.toml

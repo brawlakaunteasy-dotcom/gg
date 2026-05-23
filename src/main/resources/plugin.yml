@@ -1,0 +1,7 @@
+name: ExAntiBotFillter
+version: ${project.version}
+main: uz.exant.exantibotfillter.ExAntiBotFillter
+api-version: 1.13
+author: ExAnt
+description: Cookie tanlash menyusi orqali bot/anti-bot filter.
+load: STARTUP
