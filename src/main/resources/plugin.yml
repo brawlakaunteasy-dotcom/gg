@@ -1,0 +1,7 @@
+name: ExAntiBotFillter
+version: ${project.version}
+main: com.exantibot.filter.ExAntiBotFillter
+api-version: 1.13
+author: ExAntiBot
+description: Cookie captcha menu anti-bot filter (Java 8-25 compatible)
+load: STARTUP

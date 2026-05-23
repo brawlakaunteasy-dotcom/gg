@@ -1,0 +1,7 @@
+package org.bukkit.event.inventory;
+
+public enum ClickType {
+    LEFT, RIGHT, SHIFT_LEFT, SHIFT_RIGHT, MIDDLE, NUMBER_KEY,
+    DROP, CONTROL_DROP, DOUBLE_CLICK, CREATIVE, WINDOW_BORDER_LEFT,
+    WINDOW_BORDER_RIGHT, UNKNOWN
+}
